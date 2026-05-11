@@ -1,0 +1,48 @@
+{
+  "template_name": "工程科研项目申报书",
+  "sections": [
+    {
+      "section_id": "S01",
+      "name": "项目背景与痛点",
+      "goal": "说明科研项目申报、结项验收和技术报告撰写中的资料分散、复用困难、格式检查耗时等问题。",
+      "keywords": ["资料分散", "历史材料", "申报书", "结题", "技术报告"],
+      "required": true
+    },
+    {
+      "section_id": "S02",
+      "name": "研究内容",
+      "goal": "围绕本地知识库、检索增强、任务协同 Agent、审查闭环和 DOCX 输出描述研究内容。",
+      "keywords": ["研究内容", "本地知识库", "检索增强", "Agent", "DOCX"],
+      "required": true
+    },
+    {
+      "section_id": "S03",
+      "name": "技术路线",
+      "goal": "描述资料治理、模板解析、Planner/Retriever/Writer/Reviewer/Formatter 协同、反思修订和人工确认流程。",
+      "keywords": ["技术路线", "Planner", "Retriever", "Writer", "Reviewer", "Formatter", "闭环"],
+      "required": true
+    },
+    {
+      "section_id": "S04",
+      "name": "创新点",
+      "goal": "提炼可检索、可追溯、可复核、结构化提示词、检查清单和 DOCX 格式输出等创新点。",
+      "keywords": ["创新点", "可追溯", "可复核", "结构化提示词", "检查清单"],
+      "required": true
+    },
+    {
+      "section_id": "S05",
+      "name": "进度计划",
+      "goal": "按阶段说明需求分析、知识库构建、Agent 开发、审校增强、试用验收和归档。",
+      "keywords": ["进度计划", "阶段", "试用", "验收", "归档"],
+      "required": true
+    },
+    {
+      "section_id": "S06",
+      "name": "考核指标",
+      "goal": "形成可量化、可验收的系统能力、资料处理、章节生成、审查准确性和文档输出指标。",
+      "keywords": ["考核指标", "验收", "准确性", "引用", "DOCX"],
+      "required": true
+    }
+  ]
+}
+

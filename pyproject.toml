@@ -1,0 +1,27 @@
+[project]
+name = "research-writing-agent"
+version = "0.1.0"
+description = "A local-first collaborative writing agent for engineering research proposals and technical reports."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Research Writing Agent Contributors" }]
+dependencies = [
+  "python-docx>=1.1.0"
+]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110.0", "uvicorn>=0.27.0"]
+rag = ["pydantic>=2.0.0"]
+dev = ["pytest>=8.0.0", "ruff>=0.5.0"]
+
+[project.scripts]
+research-writing-agent = "research_writing_agent.cli:main"
+
+[tool.ruff]
+line-length = 120
+target-version = "py310"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+
